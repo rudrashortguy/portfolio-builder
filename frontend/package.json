@@ -1,0 +1,31 @@
+{
+  "name": "portfolio-builder",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "axios": "latest",
+    "r": "latest",
+    "e": "latest",
+    "a": "latest",
+    "c": "latest",
+    "t": "latest",
+    "-": "latest",
+    "o": "latest",
+    "u": "latest",
+    "d": "latest",
+    "m": "latest",
+    "x": "latest",
+    "i": "latest",
+    "s": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions"
+  ]
+}
